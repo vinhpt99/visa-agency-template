@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&amp;display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="css/slick-theme.css" />
+        <link rel="stylesheet" href="css/slick.css" />
+        <link rel="stylesheet" href="css/slick-lightbox.css" />
+        <link rel="stylesheet" href="css/bootstrap.css" />
+        <link rel="stylesheet" href="css/tailwin-dist.css" />
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body class="home">
+        <header class="bg-primary md:pt-40 md:pb-20 py-12">
+            <nav class="navbar navbar-expand-lg">
+                <div class="container">
+                    <div class="logo-block">
+                        <a class="logo-brand block" href="index.html"> <img class="w-full" src="images/logo.svg" alt="" /></a>
+                    </div>
+                    <div class="offcanvas bg-primary offcanvas-start" id="menuMain" tabindex="-1" aria-labelledby="staticBackdropLabel">
+                        <div class="offcanvas-header">
+                            <button class="btn-close" type="button" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+                        </div>
+                        <div class="offcanvas-body justify-end">
+                            <ul class="navbar-nav">
+                                <li class="nav-item"><a class="nav-link max-sm:text-28 active" aria-current="page" href="index.html">Главная</a></li>
+                                <li class="nav-item"><a class="nav-link max-sm:text-28" aria-current="page" href="blog.html">Блог</a></li>
+                                <li class="nav-item"><a class="nav-link max-sm:text-28" aria-current="page" href="about.html">О нас</a></li>
+                                <li class="nav-item"><a class="nav-link max-sm:text-28" aria-current="page" href="contact.html">Контакты</a></li>
+                            </ul>
+                            <ul class="list-category flex flex-wrap show-sp xl:mt-32 mt-24 max-md:flex-column">
+                                <li>
+                                    <a class="flex items-center px-8 text-white" href="#"
+                                        ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-america.png" alt="" /></span><span>США</span></a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="flex items-center px-8 text-white" href="#"
+                                        ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-en.png" alt="" /></span><span>Британия</span></a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="flex items-center px-8 text-white" href="#"
+                                        ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-canada.png" alt="" /></span><span>Канада</span></a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="flex items-center px-8 text-white" href="#"
+                                        ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-australia.png" alt="" /></span><span>Австралия</span></a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="flex items-center px-8 text-white" href="#"
+                                        ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-japan.png" alt="" /></span><span>Япония</span></a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="flex items-center px-8 text-white" href="#"
+                                        ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-china.png" alt="" /></span><span>Китай</span></a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="flex items-center px-8 text-white" href="#"
+                                        ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-europe.png" alt="" /></span><span>Шенген</span></a
+                                    >
+                                </li>
+                            </ul>
+                            <ul class="list-link flex justify-center gap-x-8 show-sp 2lx:gap-x-16 xl:gap-x-12">
+                                <li>
+                                    <a class="flex gap-x-12 items-center p-8 border border-white rounded text-white" href="#">
+                                        <span class="icon"> <img class="w-full" src="images/icon-flag1.png" alt="" /></span><span class="text-20">США</span></a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="flex gap-x-12 items-center p-8 border border-white rounded text-white" href="#">
+                                        <span class="icon"> <img class="w-full" src="images/icon-flag2.png" alt="" /></span><span class="text-20">Британия</span></a
+                                    >
+                                </li>
+                                <li>
+                                    <a class="flex gap-x-12 items-center p-8 border border-white rounded text-white" href="#">
+                                        <span class="icon"> <img class="w-full" src="images/icon-flag3.png" alt="" /></span><span class="text-20">Канада</span></a
+                                    >
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="group-right flex gap-16 items-center ml-16">
+                        <div class="language dropdown dropdown-hover text-white">
+                            <div class="language-btn flex justify-center items-center" data-bs-toggle="dropdown" aria-expanded="false">En</div>
+                            <ul class="dropdown-menu dropdown-menu-end mt-4">
+                                <li><a class="dropdown-item" href="#">Vi</a></li>
+                                <li><a class="dropdown-item" href="#">En</a></li>
+                            </ul>
+                        </div>
+                        <div class="navbar-btn text-white" data-bs-toggle="offcanvas" href="#menuMain" role="button" aria-controls="offcanvasExample"><span></span></div>
+                    </div>
+                    <ul class="list-category flex flex-wrap show-pc xl:mt-32 mt-24 max-md:flex-column">
+                        <li>
+                            <a class="flex items-center px-8 text-white" href="#"
+                                ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-america.png" alt="" /></span><span>США</span></a
+                            >
+                        </li>
+                        <li>
+                            <a class="flex items-center px-8 text-white" href="#"
+                                ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-en.png" alt="" /></span><span>Британия</span></a
+                            >
+                        </li>
+                        <li>
+                            <a class="flex items-center px-8 text-white" href="#"
+                                ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-canada.png" alt="" /></span><span>Канада</span></a
+                            >
+                        </li>
+                        <li>
+                            <a class="flex items-center px-8 text-white" href="#"
+                                ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-australia.png" alt="" /></span><span>Австралия</span></a
+                            >
+                        </li>
+                        <li>
+                            <a class="flex items-center px-8 text-white" href="#"
+                                ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-japan.png" alt="" /></span><span>Япония</span></a
+                            >
+                        </li>
+                        <li>
+                            <a class="flex items-center px-8 text-white" href="#"
+                                ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-china.png" alt="" /></span><span>Китай</span></a
+                            >
+                        </li>
+                        <li>
+                            <a class="flex items-center px-8 text-white" href="#"
+                                ><span class="icon-flag 2xl:w-52 xl:w-40 w-32"> <img class="w-full" src="images/flag-europe.png" alt="" /></span><span>Шенген</span></a
+                            >
+                        </li>
+                    </ul>
+                    <ul class="list-link flex justify-center gap-x-8 show-pc 2lx:gap-x-16 xl:gap-x-12">
+                        <li>
+                            <a class="flex gap-x-12 items-center p-8 border border-white rounded text-white" href="#">
+                                <span class="icon"> <img class="w-full" src="images/icon-flag1.png" alt="" /></span><span class="text-20">США</span></a
+                            >
+                        </li>
+                        <li>
+                            <a class="flex gap-x-12 items-center p-8 border border-white rounded text-white" href="#">
+                                <span class="icon"> <img class="w-full" src="images/icon-flag2.png" alt="" /></span><span class="text-20">Британия</span></a
+                            >
+                        </li>
+                        <li>
+                            <a class="flex gap-x-12 items-center p-8 border border-white rounded text-white" href="#">
+                                <span class="icon"> <img class="w-full" src="images/icon-flag3.png" alt="" /></span><span class="text-20">Канада</span></a
+                            >
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <section class="sec-banner text-white xl:py-70 py-32">
+                <div class="bg imgDrop bg-primary"><img src="images/bg1.png" alt="" /></div>
+                <div class="container">
+                    <div class="banner-row flex max-md:flex-col items-center">
+                        <div class="group flex-grow-1 pb-24 max-md:text-center">
+                            <h1 class="ttl text-96 font-bold">Оформление виз в США, Канаду, Великобританию</h1>
+                            <div class="text-32 mt-24">Открываем мир — без границ и отказов.</div>
+                        </div>
+                        <ul class="list-flag flex-shrink-0 gap-y-16 flex 2xl:gap-y-24 md:flex-col gap-x-12">
+                            <li class="max-md:w-60 max-md:flex-shrink-0">
+                                <div class="icon"><img class="w-full" src="images/flg_cnd.png" alt="" /></div>
+                            </li>
+                            <li class="max-md:w-60 max-md:flex-shrink-0">
+                                <div class="icon"><img class="w-full" src="images/flg_m.png" alt="" /></div>
+                            </li>
+                            <li class="max-md:w-60 max-md:flex-shrink-0">
+                                <div class="icon"><img class="w-full" src="images/flg_usa.png" alt="" /></div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="bg-primary border border-solid border-white pt-24 pb-24 px-16 2xl:mt-60 xl:mt-40 lg:mt-32 mt-24 lg:px-40 lg:pb-40">
+                        <form class="form-info">
+                            <div class="text-sub text-20 text-center">Оставьте заявку — мы свяжемся с вами и подберем оптимальное решение.</div>
+                            <div class="row mt-24 items-end gap-y-16">
+                                <div class="col-12 col-md-4">
+                                    <div class="form-field">
+                                        <div class="wrap">
+                                            <label class="label" for="">Имя *</label>
+                                            <input class="input" type="text" placeholder="Введите имя" />
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <div class="form-field">
+                                        <div class="wrap">
+                                            <label class="label" for="">Телефон *</label>
+                                            <input class="input" type="text" placeholder="+ 38 (0 __ ) ___ - __ - __" />
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 col-md-4">
+                                    <div class="form-field">
+                                        <div class="wrap">
+                                            <button class="btn-submit hover:drop-shadow-2xl" type="submit">Оставьте заявку</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </section>
+            <section class="bg-grey xl:py-70 py-32">
+                <div class="group">
+                    <div class="container">
+                        <div class="sec-heading flex items-center gap-x-12">
+                            <ul class="list-flag flex gap-x-4 md:gap-x-8">
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag1.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag2.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag3.png" alt="" /></li>
+                            </ul>
+                            <h2 class="text-24 font-bold">Наше агентство — это:</h2>
+                        </div>
+                        <div class="row mt-24 row-about md:gap-y-20 gap-y-12 xl:mt-40 lg:mt-32">
+                            <div class="col-12 col-md-4 col-lg-3">
+                                <div class="inner h-full bg-primary text-white rounded-4 2xl:p-24 xl:p-16 p-20">
+                                    <div class="icon xl:w-90 lg:w-70 md:w-52 w-48"><img class="w-full" src="images/icon1.svg" alt="" /></div>
+                                    <div class="text-20 2xl:mt-80 xl:mt-60 lg:mt-40 md-32 mt-24">Персональный менеджер под каждый кейс</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 col-lg-3">
+                                <div class="inner h-full bg-primary text-white rounded-4 2xl:p-24 xl:p-16 p-20">
+                                    <div class="icon xl:w-90 lg:w-70 md:w-52 w-48"><img class="w-full" src="images/icon2.svg" alt="" /></div>
+                                    <div class="text-20 2xl:mt-80 xl:mt-60 lg:mt-40 md-32 mt-24">20+ лет опыта и тысячи одобренных виз</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 col-lg-3">
+                                <div class="inner h-full bg-primary text-white rounded-4 2xl:p-24 xl:p-16 p-20">
+                                    <div class="icon xl:w-90 lg:w-70 md:w-52 w-48"><img class="w-full" src="images/icon3.svg" alt="" /></div>
+                                    <div class="text-20 2xl:mt-80 xl:mt-60 lg:mt-40 md-32 mt-24">Актуальная информация от посольств</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 col-lg-3">
+                                <div class="inner h-full bg-primary text-white rounded-4 2xl:p-24 xl:p-16 p-20">
+                                    <div class="icon xl:w-90 lg:w-70 md:w-52 w-48"><img class="w-full" src="images/icon4.svg" alt="" /></div>
+                                    <div class="text-20 2xl:mt-80 xl:mt-60 lg:mt-40 md-32 mt-24">Работаем с отказами и сложными ситуациями</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 col-lg-3">
+                                <div class="inner h-full bg-primary text-white rounded-4 2xl:p-24 xl:p-16 p-20">
+                                    <div class="icon xl:w-90 lg:w-70 md:w-52 w-48"><img class="w-full" src="images/icon5.svg" alt="" /></div>
+                                    <div class="text-20 2xl:mt-80 xl:mt-60 lg:mt-40 md-32 mt-24">Профессиональное заполнение анкет</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 col-lg-3">
+                                <div class="inner h-full bg-primary text-white rounded-4 2xl:p-24 xl:p-16 p-20">
+                                    <div class="icon xl:w-90 lg:w-70 md:w-52 w-48"><img class="w-full" src="images/icon6.svg" alt="" /></div>
+                                    <div class="text-20 2xl:mt-80 xl:mt-60 lg:mt-40 md-32 mt-24">Конфиденциальность и безопасные каналы связи</div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4 col-lg-3">
+                                <div class="inner h-full bg-primary text-white rounded-4 2xl:p-24 xl:p-16 p-20">
+                                    <div class="icon xl:w-90 lg:w-70 md:w-52 w-48"><img class="w-full" src="images/icon7.svg" alt="" /></div>
+                                    <div class="text-20 2xl:mt-80 xl:mt-60 lg:mt-40 md-32 mt-24">Поддержка на всех этапах — от заявки до визы</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group xl:mt-70 mt-48">
+                    <div class="container">
+                        <div class="sec-heading flex items-center gap-x-12">
+                            <ul class="list-flag flex gap-x-4 md:gap-x-8">
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag1.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag2.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag3.png" alt="" /></li>
+                            </ul>
+                            <h2 class="text-24 font-bold">Мы помогаем получить визы:</h2>
+                        </div>
+                        <div class="row mt-24 why-row xl:gap-y-24 gap-y-16">
+                            <div class="col-12 col-lg-6">
+                                <a class="item hover:drop-shadow-lg" href="#">
+                                    <div class="images">
+                                        <div class="imgDrop"><img src="images/4.jpg" alt="" /></div>
+                                    </div>
+                                    <div class="content">
+                                        <div class="ttl 2xl:p-20 xl:p-16 p-12 text-40 text-white">Туристические</div>
+                                    </div></a
+                                >
+                            </div>
+                            <div class="col-12 col-lg-6">
+                                <a class="item hover:drop-shadow-lg" href="#">
+                                    <div class="images">
+                                        <div class="imgDrop"><img src="images/5.jpg" alt="" /></div>
+                                    </div>
+                                    <div class="content">
+                                        <div class="ttl 2xl:p-20 xl:p-16 p-12 text-40 text-white">Студенческие</div>
+                                    </div></a
+                                >
+                            </div>
+                            <div class="col-12 col-lg-6">
+                                <a class="item hover:drop-shadow-lg" href="#">
+                                    <div class="images">
+                                        <div class="imgDrop"><img src="images/6.jpg" alt="" /></div>
+                                    </div>
+                                    <div class="content">
+                                        <div class="ttl 2xl:p-20 xl:p-16 p-12 text-40 text-white">Деловые</div>
+                                    </div></a
+                                >
+                            </div>
+                            <div class="col-12 col-lg-6">
+                                <a class="item hover:drop-shadow-lg" href="#">
+                                    <div class="images">
+                                        <div class="imgDrop"><img src="images/7.jpg" alt="" /></div>
+                                    </div>
+                                    <div class="content">
+                                        <div class="ttl 2xl:p-20 xl:p-16 p-12 text-40 text-white">Гостевые</div>
+                                    </div></a
+                                >
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group xl:mt-70 mt-48">
+                    <div class="container">
+                        <div class="sec-heading flex items-center gap-x-12">
+                            <ul class="list-flag flex gap-x-4 md:gap-x-8">
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag1.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag2.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag3.png" alt="" /></li>
+                            </ul>
+                            <h2 class="text-24 font-bold">Готовы обсудить ваш кейс?</h2>
+                        </div>
+                        <div class="bg-primary border border-solid border-white pt-24 pb-24 px-16 text-white mt-24 lg:px-40 lg:pb-40">
+                            <form class="form-info">
+                                <div class="text-sub text-20 text-center">Оставьте заявку — мы свяжемся с вами и подберем оптимальное решение.</div>
+                                <div class="row mt-24 items-end gap-y-16">
+                                    <div class="col-12 col-md-4">
+                                        <div class="form-field">
+                                            <div class="wrap">
+                                                <label class="label" for="">Имя *</label>
+                                                <input class="input" type="text" placeholder="Введите имя" />
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-md-4">
+                                        <div class="form-field">
+                                            <div class="wrap">
+                                                <label class="label" for="">Телефон *</label>
+                                                <input class="input" type="text" placeholder="+ 38 (0 __ ) ___ - __ - __" />
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-md-4">
+                                        <div class="form-field">
+                                            <div class="wrap">
+                                                <button class="btn-submit hover:drop-shadow-2xl" type="submit">Оставьте заявку</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="group xl:mt-70 mt-48">
+                    <div class="container">
+                        <div class="sec-heading flex items-center gap-x-12">
+                            <ul class="list-flag flex gap-x-4 md:gap-x-8">
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag1.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag2.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag3.png" alt="" /></li>
+                            </ul>
+                            <h2 class="text-24 font-bold">Наша команда</h2>
+                        </div>
+                        <div class="slider slider-our-team mt-24 arr-insite slider-space-20">
+                            <div>
+                                <div class="item">
+                                    <div class="images imgDrop"><img src="images/image.png" alt="" /></div>
+                                    <div class="content pt-16 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl font-bold text-14 px-8 py-4 bg-blue">Визовый консультант</div>
+                                        <div class="team-name">Владимир Рудешко</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item">
+                                    <div class="images imgDrop"><img src="images/image.png" alt="" /></div>
+                                    <div class="content pt-16 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl font-bold text-14 px-8 py-4 bg-blue">Визовый консультант</div>
+                                        <div class="team-name">Владимир Рудешко</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item">
+                                    <div class="images imgDrop"><img src="images/image.png" alt="" /></div>
+                                    <div class="content pt-16 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl font-bold text-14 px-8 py-4 bg-blue">Визовый консультант</div>
+                                        <div class="team-name">Владимир Рудешко</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item">
+                                    <div class="images imgDrop"><img src="images/image.png" alt="" /></div>
+                                    <div class="content pt-16 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl font-bold text-14 px-8 py-4 bg-blue">Визовый консультант</div>
+                                        <div class="team-name">Владимир Рудешко</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item">
+                                    <div class="images imgDrop"><img src="images/image.png" alt="" /></div>
+                                    <div class="content pt-16 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl font-bold text-14 px-8 py-4 bg-blue">Визовый консультант</div>
+                                        <div class="team-name">Владимир Рудешко</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item">
+                                    <div class="images imgDrop"><img src="images/image.png" alt="" /></div>
+                                    <div class="content pt-16 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl font-bold text-14 px-8 py-4 bg-blue">Визовый консультант</div>
+                                        <div class="team-name">Владимир Рудешко</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item">
+                                    <div class="images imgDrop"><img src="images/image.png" alt="" /></div>
+                                    <div class="content pt-16 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl font-bold text-14 px-8 py-4 bg-blue">Визовый консультант</div>
+                                        <div class="team-name">Владимир Рудешко</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item">
+                                    <div class="images imgDrop"><img src="images/image.png" alt="" /></div>
+                                    <div class="content pt-16 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl font-bold text-14 px-8 py-4 bg-blue">Визовый консультант</div>
+                                        <div class="team-name">Владимир Рудешко</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group xl:mt-70 mt-48">
+                    <div class="container">
+                        <div class="sec-heading flex items-center gap-x-12">
+                            <ul class="list-flag flex gap-x-4 md:gap-x-8">
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag1.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag2.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag3.png" alt="" /></li>
+                            </ul>
+                            <h2 class="text-24 font-bold">Отзывы наших клиентов</h2>
+                        </div>
+                        <div class="slider slider-feedback mt-24 bg-white">
+                            <div>
+                                <div class="item pt-40 pl-16 pb-32 xl:pr-40 pr-16 xl:pt-60">
+                                    <div class="content pt-8 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl px-8 py-4 bg-blue">Инна</div>
+                                        <div class="team-name text-14 font-bold">Мама студентки University College London</div>
+                                    </div>
+                                    <div class="des mt-20">
+                                        <p>1 Мы хотели, чтобы наша дочь училась в одном из топ 10 университетов мира.</p>
+                                        Совершенно случайно попали к Юлии и поняли, что человек знает о чем говорит. |Уже тогда мы поняли, что заниматься этим вопросом в 11 классе – это поздно.
+                                        <p>Первым этапом для нас стало поступление в среднюю школу Англии на A-Level.</p>
+                                        Требования высокие, английский не дотягивал, но план подготовки, который нам посоветовала Юля летом, сработал. Репетиторы, месяц в Англии на зимние каникулы, переговоры со школам об отсрочках тестов и…она поступила в лучшую школу Великобритании по рейтингам поступления в ВУЗы –  Cardiff Sixth Form College. На протяжении всех двух лет учебы Юля была на связи, помогала с оплатами, отвечала на вопросы и стала настоящим другом семьи. Спасибо за это.П.С. дочь поступила в University College London - #7 в мире!
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item pt-40 pl-16 pb-32 xl:pr-40 pr-16 xl:pt-60">
+                                    <div class="content pt-8 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl px-8 py-4 bg-blue">Инна</div>
+                                        <div class="team-name text-14 font-bold">Мама студентки University College London</div>
+                                    </div>
+                                    <div class="des mt-20">
+                                        <p>2 Мы хотели, чтобы наша дочь училась в одном из топ 10 университетов мира.</p>
+                                        Совершенно случайно попали к Юлии и поняли, что человек знает о чем говорит. |Уже тогда мы поняли, что заниматься этим вопросом в 11 классе – это поздно.
+                                        <p>Первым этапом для нас стало поступление в среднюю школу Англии на A-Level.</p>
+                                        Требования высокие, английский не дотягивал, но план подготовки, который нам посоветовала Юля летом, сработал. Репетиторы, месяц в Англии на зимние каникулы, переговоры со школам об отсрочках тестов и…она поступила в лучшую школу Великобритании по рейтингам поступления в ВУЗы –  Cardiff Sixth Form College. На протяжении всех двух лет учебы Юля была на связи, помогала с оплатами, отвечала на вопросы и стала настоящим другом семьи. Спасибо за это.П.С. дочь поступила в University College London - #7 в мире!
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item pt-40 pl-16 pb-32 xl:pr-40 pr-16 xl:pt-60">
+                                    <div class="content pt-8 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl px-8 py-4 bg-blue">Инна</div>
+                                        <div class="team-name text-14 font-bold">Мама студентки University College London</div>
+                                    </div>
+                                    <div class="des mt-20">
+                                        <p>3 Мы хотели, чтобы наша дочь училась в одном из топ 10 университетов мира.</p>
+                                        Совершенно случайно попали к Юлии и поняли, что человек знает о чем говорит. |Уже тогда мы поняли, что заниматься этим вопросом в 11 классе – это поздно.
+                                        <p>Первым этапом для нас стало поступление в среднюю школу Англии на A-Level.</p>
+                                        Требования высокие, английский не дотягивал, но план подготовки, который нам посоветовала Юля летом, сработал. Репетиторы, месяц в Англии на зимние каникулы, переговоры со школам об отсрочках тестов и…она поступила в лучшую школу Великобритании по рейтингам поступления в ВУЗы –  Cardiff Sixth Form College. На протяжении всех двух лет учебы Юля была на связи, помогала с оплатами, отвечала на вопросы и стала настоящим другом семьи. Спасибо за это.П.С. дочь поступила в University College London - #7 в мире!
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item pt-40 pl-16 pb-32 xl:pr-40 pr-16 xl:pt-60">
+                                    <div class="content pt-8 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl px-8 py-4 bg-blue">Инна</div>
+                                        <div class="team-name text-14 font-bold">Мама студентки University College London</div>
+                                    </div>
+                                    <div class="des mt-20">
+                                        <p>4 Мы хотели, чтобы наша дочь училась в одном из топ 10 университетов мира.</p>
+                                        Совершенно случайно попали к Юлии и поняли, что человек знает о чем говорит. |Уже тогда мы поняли, что заниматься этим вопросом в 11 классе – это поздно.
+                                        <p>Первым этапом для нас стало поступление в среднюю школу Англии на A-Level.</p>
+                                        Требования высокие, английский не дотягивал, но план подготовки, который нам посоветовала Юля летом, сработал. Репетиторы, месяц в Англии на зимние каникулы, переговоры со школам об отсрочках тестов и…она поступила в лучшую школу Великобритании по рейтингам поступления в ВУЗы –  Cardiff Sixth Form College. На протяжении всех двух лет учебы Юля была на связи, помогала с оплатами, отвечала на вопросы и стала настоящим другом семьи. Спасибо за это.П.С. дочь поступила в University College London - #7 в мире!
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item pt-40 pl-16 pb-32 xl:pr-40 pr-16 xl:pt-60">
+                                    <div class="content pt-8 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl px-8 py-4 bg-blue">Инна</div>
+                                        <div class="team-name text-14 font-bold">Мама студентки University College London</div>
+                                    </div>
+                                    <div class="des mt-20">
+                                        <p>5 Мы хотели, чтобы наша дочь училась в одном из топ 10 университетов мира.</p>
+                                        Совершенно случайно попали к Юлии и поняли, что человек знает о чем говорит. |Уже тогда мы поняли, что заниматься этим вопросом в 11 классе – это поздно.
+                                        <p>Первым этапом для нас стало поступление в среднюю школу Англии на A-Level.</p>
+                                        Требования высокие, английский не дотягивал, но план подготовки, который нам посоветовала Юля летом, сработал. Репетиторы, месяц в Англии на зимние каникулы, переговоры со школам об отсрочках тестов и…она поступила в лучшую школу Великобритании по рейтингам поступления в ВУЗы –  Cardiff Sixth Form College. На протяжении всех двух лет учебы Юля была на связи, помогала с оплатами, отвечала на вопросы и стала настоящим другом семьи. Спасибо за это.П.С. дочь поступила в University College London - #7 в мире!
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item pt-40 pl-16 pb-32 xl:pr-40 pr-16 xl:pt-60">
+                                    <div class="content pt-8 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl px-8 py-4 bg-blue">Инна</div>
+                                        <div class="team-name text-14 font-bold">Мама студентки University College London</div>
+                                    </div>
+                                    <div class="des mt-20">
+                                        <p>6 Мы хотели, чтобы наша дочь училась в одном из топ 10 университетов мира.</p>
+                                        Совершенно случайно попали к Юлии и поняли, что человек знает о чем говорит. |Уже тогда мы поняли, что заниматься этим вопросом в 11 классе – это поздно.
+                                        <p>Первым этапом для нас стало поступление в среднюю школу Англии на A-Level.</p>
+                                        Требования высокие, английский не дотягивал, но план подготовки, который нам посоветовала Юля летом, сработал. Репетиторы, месяц в Англии на зимние каникулы, переговоры со школам об отсрочках тестов и…она поступила в лучшую школу Великобритании по рейтингам поступления в ВУЗы –  Cardiff Sixth Form College. На протяжении всех двух лет учебы Юля была на связи, помогала с оплатами, отвечала на вопросы и стала настоящим другом семьи. Спасибо за это.П.С. дочь поступила в University College London - #7 в мире!
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item pt-40 pl-16 pb-32 xl:pr-40 pr-16 xl:pt-60">
+                                    <div class="content pt-8 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl px-8 py-4 bg-blue">Инна</div>
+                                        <div class="team-name text-14 font-bold">Мама студентки University College London</div>
+                                    </div>
+                                    <div class="des mt-20">
+                                        <p>7 Мы хотели, чтобы наша дочь училась в одном из топ 10 университетов мира.</p>
+                                        Совершенно случайно попали к Юлии и поняли, что человек знает о чем говорит. |Уже тогда мы поняли, что заниматься этим вопросом в 11 классе – это поздно.
+                                        <p>Первым этапом для нас стало поступление в среднюю школу Англии на A-Level.</p>
+                                        Требования высокие, английский не дотягивал, но план подготовки, который нам посоветовала Юля летом, сработал. Репетиторы, месяц в Англии на зимние каникулы, переговоры со школам об отсрочках тестов и…она поступила в лучшую школу Великобритании по рейтингам поступления в ВУЗы –  Cardiff Sixth Form College. На протяжении всех двух лет учебы Юля была на связи, помогала с оплатами, отвечала на вопросы и стала настоящим другом семьи. Спасибо за это.П.С. дочь поступила в University College London - #7 в мире!
+                                    </div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="item pt-40 pl-16 pb-32 xl:pr-40 pr-16 xl:pt-60">
+                                    <div class="content pt-8 pr-20 pb-8 pl-8 bg-primary text-white">
+                                        <div class="team-ttl px-8 py-4 bg-blue">Инна</div>
+                                        <div class="team-name text-14 font-bold">Мама студентки University College London</div>
+                                    </div>
+                                    <div class="des mt-20">
+                                        <p>8 Мы хотели, чтобы наша дочь училась в одном из топ 10 университетов мира.</p>
+                                        Совершенно случайно попали к Юлии и поняли, что человек знает о чем говорит. |Уже тогда мы поняли, что заниматься этим вопросом в 11 классе – это поздно.
+                                        <p>Первым этапом для нас стало поступление в среднюю школу Англии на A-Level.</p>
+                                        Требования высокие, английский не дотягивал, но план подготовки, который нам посоветовала Юля летом, сработал. Репетиторы, месяц в Англии на зимние каникулы, переговоры со школам об отсрочках тестов и…она поступила в лучшую школу Великобритании по рейтингам поступления в ВУЗы –  Cardiff Sixth Form College. На протяжении всех двух лет учебы Юля была на связи, помогала с оплатами, отвечала на вопросы и стала настоящим другом семьи. Спасибо за это.П.С. дочь поступила в University College London - #7 в мире!
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="group xl:mt-70 mt-48">
+                    <div class="container">
+                        <div class="sec-heading flex items-center gap-x-12">
+                            <ul class="list-flag flex gap-x-4 md:gap-x-8">
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag1.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag2.png" alt="" /></li>
+                                <li class="rounded-16 overflow-hidden xxl:w-70 xl:w-48 lg:40 w-24"><img class="w-full" src="images/icon-flag3.png" alt="" /></li>
+                            </ul>
+                            <h2 class="text-24 font-bold">Новости</h2>
+                        </div>
+                        <div class="slider mt-24 slider-blog arr-outsite slider-space-20">
+                            <div>
+                                <a class="item item-blog bg-white pb-24 hover:drop-shadow-lg" href="blog-detail.html">
+                                    <div class="images imgDrop has-backdrop"><img src="images/blog1.jpg" alt="" /></div>
+                                    <div class="content-inner bg-primary text-white p-16">
+                                        <div class="time text-12">03.06.25</div>
+                                        <h4 class="text-20 font-bold">Где получить образование архитектора в Великобритании: Список университетов для международных студентов</h4>
+                                    </div>
+                                    <div class="des p-16">Образование архитектора в Великобритании признано во всем мире благодаря высокому уровню преподавания и широкому спектру программ. Для международных студентов, мечтающих о карьере в архитектуре, выбор подходящего университета является ключевым шагом на пути к успеху.</div>
+                                    <div class="px-16">
+                                        <div class="btn-more">Подробнее ...</div>
+                                    </div></a
+                                >
+                            </div>
+                            <div>
+                                <a class="item item-blog bg-white pb-24 hover:drop-shadow-lg" href="blog-detail.html">
+                                    <div class="images imgDrop has-backdrop"><img src="images/blog2.jpg" alt="" /></div>
+                                    <div class="content-inner bg-primary text-white p-16">
+                                        <div class="time text-12">03.06.25</div>
+                                        <h4 class="text-20 font-bold">Изменение стоимости консульских сборов при подаче на Visitor visa в Британию</h4>
+                                    </div>
+                                    <div class="des p-16">Также сообщаем что сбор за ускоренное рассмотрение заявки посольством (до 5 рабочих дней после сдачи биометрии) составляет 599.97 евро. Ранее эта услуга стоила 306 евро.</div>
+                                    <div class="px-16">
+                                        <div class="btn-more">Подробнее ...</div>
+                                    </div></a
+                                >
+                            </div>
+                            <div>
+                                <a class="item item-blog bg-white pb-24 hover:drop-shadow-lg" href="blog-detail.html">
+                                    <div class="images imgDrop has-backdrop"><img src="images/blog3.jpg" alt="" /></div>
+                                    <div class="content-inner bg-primary text-white p-16">
+                                        <div class="time text-12">03.06.25</div>
+                                        <h4 class="text-20 font-bold">Как упростить получение визы в США в Румынии?</h4>
+                                    </div>
+                                    <div class="des p-16">Путешествия в США всегда ассоциируются с приключениями и новыми открытиями. Но прежде чем отправиться в путь, нужно заранее позаботиться о визе. Граждане Румынии так же как и Украины должны получить визу соответствующую цели посещения США.</div>
+                                    <div class="px-16">
+                                        <div class="btn-more">Подробнее ...</div>
+                                    </div></a
+                                >
+                            </div>
+                            <div>
+                                <a class="item item-blog bg-white pb-24 hover:drop-shadow-lg" href="blog-detail.html">
+                                    <div class="images imgDrop has-backdrop"><img src="images/blog4.jpg" alt="" /></div>
+                                    <div class="content-inner bg-primary text-white p-16">
+                                        <div class="time text-12">03.06.25</div>
+                                        <h4 class="text-20 font-bold">Где получить образование архитектора в Великобритании: Список университетов для международных студентов</h4>
+                                    </div>
+                                    <div class="des p-16">Образование архитектора в Великобритании признано во всем мире благодаря высокому уровню преподавания и широкому спектру программ. Для международных студентов, мечтающих о карьере в архитектуре, выбор подходящего университета является ключевым шагом на пути к профессиональному успеху.</div>
+                                    <div class="px-16">
+                                        <div class="btn-more">Подробнее ...</div>
+                                    </div></a
+                                >
+                            </div>
+                        </div>
+                        <a class="button-primary button mt-16" href="blog.html">Все новости</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <footer class="bg-primary text-white 2xl:py-48 pt-32 pb-60">
+            <div class="container">
+                <div class="flex flex-wrap items-center gap-y-24">
+                    <div class="column-1">
+                        <div class="logo"><img class="w-full" src="images/logo.svg" alt="" /></div>
+                        <div class="coppyright text-20 mt-20">© All rights reserved</div>
+                    </div>
+                    <div class="column-2">
+                        <ul class="list-link flex justify-center gap-x-8 2lx:gap-x-16 xl:gap-x-12">
+                            <li>
+                                <a class="flex gap-x-12 items-center p-8 border border-white rounded" href="#">
+                                    <span class="icon"> <img class="w-full" src="images/icon-flag1.png" alt="" /></span><span class="text-20">США</span></a
+                                >
+                            </li>
+                            <li>
+                                <a class="flex gap-x-12 items-center p-8 border border-white rounded" href="#">
+                                    <span class="icon"> <img class="w-full" src="images/icon-flag2.png" alt="" /></span><span class="text-20">Британия</span></a
+                                >
+                            </li>
+                            <li>
+                                <a class="flex gap-x-12 items-center p-8 border border-white rounded" href="#">
+                                    <span class="icon"> <img class="w-full" src="images/icon-flag3.png" alt="" /></span><span class="text-20">Канада</span></a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="column-3">
+                        <ul class="flex gap-x-12 social-list gap-x-16">
+                            <li>
+                                <a class="block hover-zoom" href="#"><img src="images/ss-fb.svg" alt="" /></a>
+                            </li>
+                            <li>
+                                <a class="block hover-zoom" href="#"><img src="images/ss-insta.svg" alt="" /></a>
+                            </li>
+                            <li>
+                                <a class="block hover-zoom" href="#"><img src="images/ss-ytb.svg" alt="" /></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="modal fade" id="formSearch" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-body">
+                        <form class="flex" role="search">
+                            <div class="flex-grow-1">
+                                <input class="w-full form-control h-40 border border-gray px-16 focus:outline-none focus:border-primary" type="search" placeholder="Nhập từ khóa" aria-label="Search" />
+                            </div>
+                            <input class="h-40 w-90 flex-shrink-0 bg-gray-c6" type="submit" value="Tìm kiếm" />
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </body>
+    <script src="js/aos.js"></script>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/slick.min.js"></script>
+    <script src="js/slick.js"></script>
+    <script src="js/slick-lightbox.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/js.js"></script>
+    <script></script>
+</html>
